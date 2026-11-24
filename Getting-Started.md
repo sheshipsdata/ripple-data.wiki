@@ -74,12 +74,9 @@ A **codespace** is a computer in the cloud that you use through your browser. Yo
    - **Middle:** where files open. The project README opens automatically.
    - **Bottom:** the **terminal**, where you type commands
 
-### Wait for setup to finish
+### Find your terminal
 
-The first time, your codespace keeps installing DuckDB for a minute or two after the editor appears, and you'll see text scrolling in the terminal. It's done when you see five row counts and **✅ Ripple is ready**.
-
-- If the terminal says **press any key to close the terminal**, click inside it and press any key.
-- No terminal at all? Click the menu icon (three lines, top left), then **Terminal**, then **New Terminal**.
+The terminal is the panel along the bottom. If you don't see one, click the menu icon (three lines, top left), then **Terminal**, then **New Terminal**.
 
 When the terminal is ready for you, the last line looks like this:
 
@@ -88,6 +85,8 @@ When the terminal is ready for you, the last line looks like this:
 ```
 
 That's the **prompt**: the terminal waiting for you to type.
+
+> **The first time, DuckDB is still installing in the background.** You won't see it happen; the prompt appears right away. It takes a minute or two, so if a DuckDB command in Step 4 says `command not found`, wait a minute and try again.
 
 **Pop-ups:** small boxes in the bottom right about extensions or settings are normal. Close them with the **×**. If one offers to open the **Visual Studio Code app**, stay in the browser.
 
